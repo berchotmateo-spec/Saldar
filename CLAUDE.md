@@ -384,6 +384,9 @@ si cambian la dirección, las ciudades o el horario, actualizarlo a mano.
       04/11/2026: Mateo solicitó la indexación de la portada ✅ (aparece en
       Google en días). Falta el Perfil de Empresa (lo hace el dueño).
 - [ ] Recordatorio en el calendario de Mateo para renovar el dominio.
+- [x] Recordatorio mensual en el Google Calendar de Mateo: "Cobrar abono web —
+      Saldar", el día 1 de cada mes a las 10 (privado; el monto va ahí, no acá).
+      Creado el 01/12/2026.
 
 ## Registro de cambios
 
